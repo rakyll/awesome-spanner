@@ -47,6 +47,7 @@ you know other awesome Spanner resources.
 * [hammer](https://github.com/daichirata/hammer) - Schema management tool for Spanner.
 * [yo](https://github.com/cloudspannerecosystem/yo) - A command-line tool to generate Go code for Google Cloud Spanner.
 * [handy-spanner](https://github.com/gcpug/handy-spanner) - An unofficial SQLite backed Spanner emulator.
+* [spanbolt](https://github.com/strise/spanbolt) - A fast drop-in replacement for the Spanner emulator, built on GoogleSQL, for tests and CI.
 * [spannerz](https://github.com/rakyll/spannerz) - Query planner visualizer that also provides introspection tools for Go programs.
 * [spanner-dump](https://github.com/cloudspannerecosystem/spanner-dump) - A command-line tool to export Cloud Spanner databases in text format.
 
